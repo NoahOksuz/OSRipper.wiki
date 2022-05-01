@@ -31,7 +31,7 @@ OSRipper uses this Code but makes it FUD. Our first step is critical in ensuring
 When the user generates this Backdoor first of all 50 (commented) pseudorandomly generated lines will appear on top of the file. Due to the fact that there are 50 lines with 50 characters each it would be a mathematical phenomenon that 2 same Backdoors will ever be generated with this tool.
 
 Our backdoor would look like this now:
-
+(Since v0.2.3 i have also started randomizing the variables like e.g. port and host)
 ```python
 port = 3131
 
